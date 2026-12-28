@@ -1,16 +1,6 @@
 # 中国世界遗产名录
 
-## 上游项目
 
-- 仓库：https://github.com/StartBootstrap/startbootstrap-scrolling-nav
-- 许可证：MIT（原作者版权声明完整保留于 `LICENSE`）
-
-## 本站改动
-
-- 改写首页为中国世界遗产名录，替换原模板全部英文占位内容
-- 新增 61 处遗产条目卡片，含类别标签与省域分布
-- 新增分类统计指标区与说明区
-- 保留上游 dist/css/styles.css 样式与 LICENSE
 
 ## 内容来源
 
